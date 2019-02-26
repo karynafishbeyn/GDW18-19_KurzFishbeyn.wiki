@@ -1,0 +1,41 @@
+## Methoden
+* **GET**: Abrufen von Informationen (Read) 
+* **POST**: Erstellen/Aktualisieren neuen Ressource/Entität (Create) 
+* **PUT**: Erzeugen oder Aktualisieren von Informationen zu einer Ressource/Entität (Update) 
+* **DELETE**: Entfernen einer Ressource/Entität (Delete) 
+
+## Person
+
+| Verb   |      URI/template      | Use  | Content-Type   |
+|----------|:-------------:|------:|------:|
+| POST|  /person | Erzeugen einer Person |  json |
+| GET |  /person | Abfrage nach Information aller Personen |json |
+| GET |    /person/{person_id}   |Abfrage nach Information einer Person |json |
+| DELETE |    /person/{person_id}   |Löschen von einer Person |json |
+
+
+## Einkaufsliste
+
+| Verb   |      URI/template      | Use  |Content-Type  |
+|----------|:-------------:|------:|------:|
+| POST |  /list | Erzeugen einer neuen Liste | json |
+| GET |    /list/{list_id}   |Abfrage nach Informationen der Liste | json |
+| PUT |  /list/{item_id} | Aktualisieren der Liste mit neuen Informationen | json |
+| DELETE |    /list/{item_id}   |Löschen von Items | json |
+| DELETE |  /list/{list_id} | Löschen der Liste | json |
+
+
+## Kasse
+| Verb   |      URI/template      | Use  |Content-Type  |
+|----------|:-------------:|------:|------:|
+| POST |  /kasse | Erzeugen einer neuen Kasse | json |
+| GET |    /kasse/{person_id}   |Abfrage nach Informationen aller Personen, die Zugriff auf Kasse haben | json |
+| GET |  /kasse/{kasse_id} | Abfrage nach Informationen der Kasse | json |
+| PUT |    /kasse/{kasse_id}   |Aktualisieren der Kasse, Geld hinzufügen | json |
+
+
+
+
+
+
+
