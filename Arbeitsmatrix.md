@@ -1,12 +1,12 @@
 | Aufgabe | Karyna Fishbeyn | Theresa Kurz  |
 |--------|-----:|---|
-|    Projektidee    | 33,3%    |  33,3% |
+|    Projektidee    | 50%    |  50% |
 |  Externe Webservices   |    -  | -  |
-|   Domänenmodell      |   -   |  80% |
+|   Domänenmodell      |   -   |  100% |
 |  REST-Modellierung      |   50%  |  50% |
 |   Topic-Modellierung     |   100%   | -  |
-|     Github-Code  |  15%   | 35%  |
-|      Wiki-Einträge  |   70%   | 30%  |
+|     Github-Code  |  50%   | 50%  |
+|      Wiki-Einträge  |   50%   | 350%  |
 |   Dokumentation   |   50%   |  50% |
 |        |     |      |   |
 |        |     |      |   |
