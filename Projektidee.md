@@ -6,7 +6,7 @@ Am Ende des Monats rechnen sie dann ab, wer welche Dinge besorgt hat und noch Ge
 
 > -> Anhand des Beispielszenarios entstanden unsere Ideen, die im Folgendem näher beschrieben werden:
 
-## Domäne/ Projektidee
+## Ideen
 * 	Einkaufsliste -> Zugriff öffentlich (WG-Mitglieder + z.B. eingeladene Gäste, Freunde)
 *  	Betrag durch WG-Mitglieder geteilt -> WG-Kasse (gemeinsames Budget)
 *  	Offene Beträge werden angezeigt
@@ -26,4 +26,7 @@ Am Ende des Monats rechnen sie dann ab, wer welche Dinge besorgt hat und noch Ge
 * 	Wochenplan (Freunde einladen, bearbeiten)
 * 	Link -> Messenger
 
+## Finale Projektidee
+*       Einkaufsliste -> Zugriff öffentlich (WG-Mitglieder..)
+*       Rezepte -> man kann Zutaten eingeben und bekommt Rezept mit jeweiligen Zutaten
 
