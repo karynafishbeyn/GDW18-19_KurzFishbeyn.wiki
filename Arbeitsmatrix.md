@@ -1,4 +1,4 @@
-| Aufgabe | Karyna Fishbeyn | Theresa Kurz  |
+| Aufgabe | Karina Fishbeyn | Theresa Kurz  |
 |--------|-----:|---|
 |    Projektidee    | 50%    |  50% |
 |  Externe Webservices   |    50%  | 50%  |
