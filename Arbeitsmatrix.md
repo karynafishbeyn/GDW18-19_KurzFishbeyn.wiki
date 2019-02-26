@@ -6,7 +6,7 @@
 |  REST-Modellierung      |   50%  |  50% |
 |   Topic-Modellierung     |   100%   | -  |
 |     Github-Code  |  50%   | 50%  |
-|      Wiki-Einträge  |   50%   | 350%  |
+|      Wiki-Einträge  |   50%   | 50%  |
 |   Dokumentation   |   50%   |  50% |
 |        |     |      |   |
 |        |     |      |   |
