@@ -17,7 +17,7 @@ Tim und seine Mitbewohner können nun alle auf eine Einkaufsliste zugreifen, in 
 Die Anwendung ermöglicht es WG-Mitgliedern eine gemeinsame Einkaufsliste zu erstellen, auf die jedes Mitglied zugreifen kann. Zudem kann jedes Mitglied weitere Items eintragen und die Liste wird bei allen Mitgliedern aktualisiert. Über die implementierte Kasse können offene Beiträge der WG-Mitglieder gezahlt werden.
 
 ## Vorgehensweise und Schwierigkeiten:
-Im Folgenden soll der Arbeitsprozess im Verlauf des Projektes beschreiben und aufgetretene Schwierigkeiten aufgezeigt werden. Das Vorgehen orientierte sich größtenteils an den Meilensteinen des Workshops. Aufgaben die während der Workshop Termine nicht erledigt werden konnten, wurden außerhalb der Termine erarbeitet.
+Im Folgenden soll der Arbeitsprozess im Verlauf des Projektes beschreiben und aufgetretene Schwierigkeiten aufgezeigt werden. Das Vorgehen orientierte sich größtenteils an den Meilensteinen des Workshops. Aufgaben die während der Workshop-Termine nicht erledigt werden konnten, wurden außerhalb der Termine erarbeitet. Innerhalb der Gruppe gab es Schwierigkeiten, da ein Kommilitone entschied aus der Gruppe auszutreten. Hinzu kam der Aspekt, dass dieses Mitglied die Kommunikation verweigerte. So entschieden wir uns, unserer Konzept umzudenken und viele der Aspekte zu ändern, die wir anfänglich für gut befunden hatten.
 
 ## Ideenfindung:
 Die Idee für die Anwendung entstand sehr schnell, da das Problem viele Studenten beschäftigt.
