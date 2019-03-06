@@ -2,6 +2,8 @@
 
 Die Recipe Puppy API ist eine einfache API. Mit Hilfe von Suchbegriffen und / oder Abfrage-Zeichenketten kann man Rezepte aus einer Datenbank von über eine Millionen Rezepten suchen.
 
+## Verwendung der API
+
 ## Optionale Parameter
 
 i : comma delimited ingredients
