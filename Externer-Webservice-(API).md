@@ -5,5 +5,7 @@ Die Recipe Puppy API ist eine einfache API. Mit Hilfe von Suchbegriffen und / od
 ## Optionale Parameter
 
 i : comma delimited ingredients
+
 q : normal search query
+
 p : page
