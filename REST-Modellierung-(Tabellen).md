@@ -26,13 +26,15 @@
 
 
 ## Kasse
+
+Die Kasse wurde mangels Zeit und wegen zu hoher Komplexität nicht weiter umgesetzt.
+
 | Verb   |      URI/template      | Use  |Content-Type  |
 |----------|:-------------:|------:|------:|
 | POST |  /kasse | Erzeugen einer neuen Kasse | json |
 | GET |    /kasse/{person_id}   |Abfrage nach Informationen aller Personen, die Zugriff auf Kasse haben | json |
 | GET |  /kasse/{kasse_id} | Abfrage nach Informationen der Kasse | json |
 | PUT |    /kasse/{kasse_id}   |Aktualisieren der Kasse, Geld hinzufügen | json |
-
 
 
 
