@@ -8,8 +8,6 @@
 |     Github-Code  |  50%   | 50%  |
 |      Wiki-Einträge  |   50%   | 50%  |
 |   Dokumentation   |   50%   |  50% |
-|        |     |      |   |
-|        |     |      |   |
 
 
 
