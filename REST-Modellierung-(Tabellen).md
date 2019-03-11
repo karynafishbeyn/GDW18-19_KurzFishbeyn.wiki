@@ -27,7 +27,7 @@
 
 ## Kasse
 
-Die Kasse wurde mangels Zeit und wegen zu hoher Komplexität nicht weiter umgesetzt.
+Die Kasse wurde mangels Zeit und wegen zu hoher Komplexität nicht weiter umgesetzt. 
 
 | Verb   |      URI/template      | Use  |Content-Type  |
 |----------|:-------------:|------:|------:|
