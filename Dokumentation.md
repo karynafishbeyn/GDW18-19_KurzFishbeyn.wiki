@@ -18,7 +18,7 @@ Die Anwendung ermöglicht es WG-Mitgliedern eine gemeinsame Einkaufsliste zu ers
 
 ## Vorgehensweise und Schwierigkeiten:
 Im Folgenden soll der Arbeitsprozess im Verlauf des Projektes beschreiben und aufgetretene Schwierigkeiten aufgezeigt werden. Das Vorgehen orientierte sich größtenteils an den Meilensteinen des Workshops. Aufgaben die während der Workshop-Termine nicht erledigt werden konnten, wurden außerhalb der Termine erarbeitet. Innerhalb der Gruppe gab es Schwierigkeiten, da ein Kommilitone entschied aus der Gruppe auszutreten. Hinzu kam der Aspekt, dass dieses Mitglied die Kommunikation verweigerte. So entschieden wir uns, unserer Konzept umzudenken und viele der Aspekte zu ändern, die wir anfänglich für gut befunden hatten. 
-Aus diesem Grund haben wir den Code sowie die Projektidee noch einmal überarbeitet. Da unsere anfängliche Idee mit einer Kasse, für uns schwierig umsetzbar war, haben wir uns für eine neue API entschieden. 
+Aus diesem Grund haben wir den Code sowie die Projektidee noch einmal überarbeitet. Da unsere anfängliche Idee mit einer Kasse, für uns schwierig umsetzbar war, haben wir uns für eine neue API entschieden. Abgesehen von diesem Punkt war unsere Gruppendynamik sehr gut und wir haben gut zusammen harmoniert.
 
 ## Ideenfindung:
 Die Idee für die Anwendung entstand sehr schnell, da das Problem viele Studenten beschäftigt. Im Laufe der Projektarbeit wurden jedoch immer wieder Ideen verworfen und neue Ideen eingebracht, da ein paar der anfänglichen Ideen schwierig realisierbar waren.
