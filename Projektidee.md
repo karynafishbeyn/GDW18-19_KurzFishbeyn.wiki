@@ -9,14 +9,10 @@ Am Ende des Monats rechnen sie dann ab, wer welche Dinge besorgt hat und noch Ge
 ## Ideen
 * 	Einkaufsliste -> Zugriff öffentlich (WG-Mitglieder + z.B. eingeladene Gäste, Freunde)
 *  	Betrag durch WG-Mitglieder geteilt -> WG-Kasse (gemeinsames Budget)
-*  	Offene Beträge werden angezeigt
-* 	Paypal, WG-Kasse (gemeinsames Budget)
-* 	KWITT, Sparkasse (Geld senden, anfordern)
-
 * 	Maps: in der Nähe liegende Geschäfte; Liste für den jeweiligen Laden
 *  	Dokumentation der Einkäufe -> Fotos von Belegzetteln
 *  	Messenger (Links zum Bezahlen)
-*	Kommentarfunktion
+
 
 
 ### Alternative Projektidee
