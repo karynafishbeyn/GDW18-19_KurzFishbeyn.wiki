@@ -4,6 +4,8 @@ Die Recipe Puppy API ist eine einfache API. Mit Hilfe von Suchbegriffen und / od
 
 ## Verwendung der API
 
+Mithilfe der URL wurde die API in den Code eingebunden.
+
 ## Optionale Parameter
 
 i : comma delimited ingredients
@@ -16,6 +18,5 @@ p : page
 [Website](http://www.recipepuppy.com/)
 
 [API](http://www.recipepuppy.com/about/api)
-
 
 
