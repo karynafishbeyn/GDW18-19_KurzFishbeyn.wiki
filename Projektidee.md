@@ -25,5 +25,5 @@ Am Ende des Monats rechnen sie dann ab, wer welche Dinge besorgt hat und noch Ge
 ## Finale Projektidee
 
 * 	Einkaufsliste -> Zugriff öffentlich (WG-Mitglieder..)
-* 	Rezepte -> man kann Zutaten eingeben und bekommt Rezept mit der jeweiligen Zutaten
+* 	Rezepte -> man kann Zutaten eingeben und bekommt Rezept mit den jeweiligen Zutaten
 
