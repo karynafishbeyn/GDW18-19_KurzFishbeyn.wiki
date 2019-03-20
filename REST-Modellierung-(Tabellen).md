@@ -18,11 +18,11 @@
 
 | Verb   |      URI/template      | Use  |Content-Type  |
 |----------|:-------------:|------:|------:|
-| POST |  /list | Erzeugen einer neuen Liste | json |
-| GET |    /list/{list_id}   |Abfrage nach Informationen der Liste | json |
-| PUT |  /list/{item_id} | Aktualisieren der Liste mit neuen Informationen | json |
-| DELETE |    /list/{item_id}   |Löschen von Items | json |
-| DELETE |  /list/{list_id} | Löschen der Liste | json |
+| POST |  /item | Erzeugen einer neuen Liste | json |
+| GET |    /item/{item_id}   |Abfrage nach Informationen der Liste | json |
+| PUT |  /item/{item_id} | Aktualisieren der Liste mit neuen Informationen | json |
+| DELETE |    /item/{item_id}   |Löschen von Items | json |
+| DELETE |  /item/{item_id} | Löschen der Liste | json |
 
 
 ## Kasse
