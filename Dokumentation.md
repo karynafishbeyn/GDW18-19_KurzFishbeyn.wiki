@@ -39,4 +39,4 @@ Der Dienstgeber stellt im Backend Funktionen bereit, die in der REST Modellierun
 Der Dienstnutzer übergibt größtenteils Daten an den Dienstgeber. Hierbei spielen die externe API, sowie die Topic Modellierung eine wichtige Rolle auf das System.
 Der Dienstnutzer nutzt den Port 3000 und ist somit unter der URL http://localhost:3000 erreichbar.
 ## Fazit:
-Im Folgenden soll das Projekt kritisch reflektiert werden. Die Zusammenarbeit in der Gruppe funktionierte gut. Während der Projektarbeit wurden Ideen geändert, verworfen und neue Ideen gesammelt dadurch das manche Ideen die wir uns vorgenommen hatten schwierig umzusetzen waren.
+Im Folgenden soll das Projekt kritisch reflektiert werden. Die Zusammenarbeit in der Gruppe funktionierte gut. Während der Projektarbeit wurden Ideen geändert, verworfen und neue Ideen gesammelt, dadurch das manche Ideen die wir uns vorgenommen hatten schwierig umsetzbar waren. Letztendlich waren nach der Überarbeitung wegen Wegfall eines Gruppenmitglieds alle Ideen, die wir uns vorgenommen haben gut umsetzbar und es gab keine Probleme.
