@@ -23,7 +23,7 @@
 | GET |    /items/{items_id}   |Abfrage nach Informationen eines bestimmten Items in der Liste | json |
 | PUT |  /items/{item_id} | Aktualisieren der Liste mit neuen Informationen | json |
 | DELETE |    /items/{item_id}   |Löschen von Items | json |
-| DELETE |  /items/{items_id} | Löschen der Liste | json |
+| DELETE |  /items | Löschen der Liste | json |
 
 
 ## Kasse
