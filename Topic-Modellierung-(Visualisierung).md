@@ -7,12 +7,12 @@
 
 ## Einkaufsliste
 * ### Publish
- `/list/{list_id}` publiziert eine neue Liste
+ `/items/{items_id}` publiziert eine neue Liste
 
- `/list/{item_id}` publiziert wenn ein neues Item hinzugefügt wird
+ `/items/{item_id}` publiziert wenn ein neues Item hinzugefügt wird
 
 * ### Subscribe
-`/list/{item_id}`  abonniert Änderungen der Liste der Items
+`/items/{item_id}`  abonniert Änderungen der Liste der Items
 
 ## Kasse
 * ### Publish
