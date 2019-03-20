@@ -30,7 +30,7 @@ Anfangs war das Domänenmodell zu klein gehalten und enthielt nicht alle wichtig
 Als Orientierung wurden die REST-Prinzipien genutzt, da diese als Vorgabe für die Realisierung galten. 
 
 ## Implementierung:
-Bisher fehlt die Implementierung der Kasse, sowie auch die konkrete (begrenzte) Einbindung der API, da dies einige Schwierigkeiten mit sich brachte. 
+Die Implementierung der Kasse wurde nicht weiter verfolgt, da dies mangels Zeit und zu hoher Komplexität nicht umsetzbar war. Wir entschieden uns für die Implementierung einer anderen API als zuerst geplant.
 
 ## Dienstgeber:
 Der Dienstgeber stellt im Backend Funktionen bereit, die in der REST Modellierung angesprochen wurden. Er ist zuständig für die Inhalte der Daten und prüft daraufhin auf falsche, abgespeicherte Daten. 
