@@ -14,13 +14,12 @@ Am Ende des Monats rechnen sie dann ab, wer welche Dinge besorgt hat und noch Ge
 *  	Messenger (Links zum Bezahlen)
 
 
-
 ### Alternative Projektidee
+
 * 	Rezepte ->  Kochen, Einkaufen gehen, Lieferservice, Liste zum abhacken
 * 	Zeit  und Aufwand des Rezepts
 * 	Filter der Rezepte (Ernährungsform,..)
 * 	Wochenplan (Freunde einladen, bearbeiten)
-* 	Link -> Messenger
 
 ## Finale Projektidee
 
