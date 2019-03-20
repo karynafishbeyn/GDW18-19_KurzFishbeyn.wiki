@@ -19,10 +19,10 @@
 | Verb   |      URI/template      | Use  |Content-Type  |
 |----------|:-------------:|------:|------:|
 | POST |  /items | Erzeugen einer neuen Liste | json |
-| GET |    /items/{item_id}   |Abfrage nach Informationen der Liste | json |
+| GET |    /items/{items_id}   |Abfrage nach Informationen der Liste | json |
 | PUT |  /items/{item_id} | Aktualisieren der Liste mit neuen Informationen | json |
 | DELETE |    /items/{item_id}   |Löschen von Items | json |
-| DELETE |  /items/{item_id} | Löschen der Liste | json |
+| DELETE |  /items/{items_id} | Löschen der Liste | json |
 
 
 ## Kasse
