@@ -30,4 +30,5 @@ Am Ende des Monats rechnen sie dann ab, wer welche Dinge besorgt hat und noch Ge
 *       Einkaufsliste -> Zugriff öffentlich (WG-Mitglieder..)
 *       Rezepte -> man kann Zutaten eingeben und bekommt Rezept mit jeweiligen Zutaten
 * 	Einkaufsliste -> Zugriff öffentlich (WG-Mitglieder..)
+* 	Rezepte -> man kann Zutaten eingeben und bekommt Rezept mit jeweiligen Zutaten
 
